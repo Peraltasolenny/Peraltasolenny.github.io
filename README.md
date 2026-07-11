@@ -6,16 +6,27 @@ Sitio web personal de Solenny Peralta López — Gerente de Proyectos de Innovac
 
 ## Stack
 
-HTML, CSS y JavaScript puro. Sin dependencias ni build. Tipografías: [Fraunces](https://fonts.google.com/specimen/Fraunces) + [Inter](https://fonts.google.com/specimen/Inter) (Google Fonts).
+HTML, CSS y JavaScript puro. Sin dependencias ni build. Identidad visual: berry + oro sobre marfil. Tipografías: [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) + [Inter](https://fonts.google.com/specimen/Inter) + [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) (Google Fonts).
 
 ## Estructura
 
 ```
-index.html      Página principal (una sola página)
-css/style.css   Estilos (variables de diseño al inicio del archivo)
-js/main.js      Menú móvil, animaciones de scroll
-assets/         Imágenes y otros recursos
+index.html            Página principal (una sola página)
+css/style.css         Estilos (variables de diseño al inicio del archivo)
+js/main.js            Menú móvil, animaciones de scroll
+blog/index.html       Portada del blog
+blog/*.html           Artículos
+blog/_plantilla.html  Plantilla para nuevos artículos (instrucciones dentro)
+assets/               Imágenes y otros recursos
 ```
+
+## Publicar un artículo nuevo
+
+1. Copia `blog/_plantilla.html` con un nombre descriptivo (ej. `mi-articulo.html`).
+2. Completa título, categoría, fecha y contenido.
+3. Agrega su tarjeta en `blog/index.html`.
+4. `git add . && git commit && git push` — en 1-2 minutos está en vivo.
+5. Comparte en LinkedIn un resumen con enlace al artículo.
 
 ## Desarrollo local
 

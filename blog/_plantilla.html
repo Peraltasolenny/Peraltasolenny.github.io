@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!--
+  PLANTILLA DE ARTÍCULO — no se enlaza desde el sitio.
+  Para publicar un post nuevo:
+  1. Copia este archivo con un nombre descriptivo, ej: mi-nuevo-articulo.html
+  2. Reemplaza TÍTULO, CATEGORÍA, FECHA y el contenido del artículo.
+  3. Agrega una tarjeta del post en blog/index.html (copia una .post-card existente).
+  4. git add + commit + push → en 1-2 minutos está en psolenny.me
+  Categorías sugeridas: Gestión de proyectos · ERP & Transformación digital ·
+  Mujeres en tecnología · IA & Productividad · Tendencias laborales
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TÍTULO DEL ARTÍCULO — Solenny Peralta López</title>
+  <meta name="description" content="RESUMEN DEL ARTÍCULO EN UNA FRASE (aparece en Google y al compartir en LinkedIn).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="../index.html" class="nav-brand">Solenny<span class="brand-dot">.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../index.html#sobre-mi">Sobre mí</a></li>
+        <li><a href="../index.html#experiencia">Experiencia</a></li>
+        <li><a href="index.html">Blog</a></li>
+        <li><a href="../index.html#contacto" class="nav-cta">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <article class="article">
+      <header class="article-header">
+        <p class="kicker">CATEGORÍA</p>
+        <h1>TÍTULO DEL ARTÍCULO</h1>
+        <p class="article-meta">Solenny Peralta López · MES AÑO · X min de lectura</p>
+      </header>
+
+      <div class="article-body">
+        <p>Párrafo de apertura: engancha con una historia, un dato o una pregunta.</p>
+
+        <h2>Primer subtítulo</h2>
+        <p>Desarrollo…</p>
+
+        <blockquote>Una frase citable — ideal para reutilizar en LinkedIn.</blockquote>
+
+        <h2>Segundo subtítulo</h2>
+        <ul>
+          <li><strong>Punto clave.</strong> Explicación.</li>
+          <li><strong>Punto clave.</strong> Explicación.</li>
+        </ul>
+
+        <h2>Cierre</h2>
+        <p>Conclusión con una llamada a la reflexión o a la acción.</p>
+      </div>
+
+      <footer class="article-footer">
+        <p>
+          ¿Te resonó este artículo? Conversemos en
+          <a href="https://www.linkedin.com/in/solennyperalta" rel="noopener" target="_blank">LinkedIn</a>
+          o escríbeme a <a href="mailto:psolenny@gmail.com">psolenny@gmail.com</a>.
+        </p>
+        <p style="margin-top: 1rem;"><a href="index.html">← Volver al blog</a></p>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Solenny Peralta López · Hecho con cariño en República Dominicana 🇩🇴</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
