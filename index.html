@@ -3,8 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Solenny Peralta López — Gerente de Proyectos de Innovación TI</title>
-  <meta name="description" content="Construyo el puente entre el negocio y la tecnología. Gerente de Proyectos de Innovación y Servicios TI, Scrum Master y especialista en implementación de ERP y gestión del cambio.">
+  <title>Solenny Peralta López — El puente entre el negocio y la tecnología</title>
+  <meta name="description" content="Ayudo a las organizaciones a convertir la tecnología en resultados: estrategia, implementación y adopción. Charlas, mentoría y gestión de proyectos de innovación.">
+
+  <!-- Open Graph (LinkedIn, WhatsApp, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://psolenny.me/">
+  <meta property="og:title" content="Solenny Peralta López — El puente entre el negocio y la tecnología">
+  <meta property="og:description" content="Ayudo a las organizaciones a convertir la tecnología en resultados: estrategia, implementación y adopción.">
+  <meta property="og:image" content="https://psolenny.me/assets/og-cover.png">
+  <meta property="og:locale" content="es_DO">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -24,9 +34,9 @@
       </button>
       <ul class="nav-menu" id="nav-menu">
         <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#experiencia">Experiencia</a></li>
-        <li><a href="#habilidades">Habilidades</a></li>
-        <li><a href="#comunidad">Comunidad</a></li>
+        <li><a href="#casos">Casos</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#charlas">Charlas</a></li>
         <li><a href="blog/index.html">Blog</a></li>
         <li><a href="#contacto" class="nav-cta">Contacto</a></li>
       </ul>
@@ -37,34 +47,43 @@
 
     <!-- ============ HERO ============ -->
     <section class="hero" id="inicio">
-      <div class="container">
-        <p class="kicker hero-kicker reveal">Santiago, República Dominicana</p>
-        <h1 class="hero-title reveal">
-          Construyo el puente entre <em>el negocio</em> y <em>la tecnología</em>.
-        </h1>
-        <p class="hero-sub reveal">
-          Soy <strong>Solenny Peralta López</strong>, Gerente de Proyectos de Innovación y Servicios TI.
-          Hablo los dos idiomas: el de los objetivos de negocio y el de los sistemas que los hacen
-          realidad. Mi trabajo es que la tecnología no solo se implemente — sino que la gente
-          la adopte y el negocio la aproveche.
-        </p>
-        <div class="hero-actions reveal">
-          <a href="#experiencia" class="btn btn-primary">Ver mi trayectoria</a>
-          <a href="blog/index.html" class="btn btn-ghost">Leer el blog</a>
+      <div class="container hero-inner">
+        <div>
+          <p class="kicker hero-kicker reveal">Santiago, República Dominicana</p>
+          <h1 class="hero-title reveal">
+            Construyo el puente entre <em>el negocio</em> y <em>la tecnología</em>.
+          </h1>
+          <p class="hero-sub reveal">
+            Soy <strong>Solenny Peralta López</strong>. Ayudo a las organizaciones a convertir
+            la tecnología en resultados: estrategia, implementación y — sobre todo — adopción.
+            Lidero proyectos de innovación, implementaciones de ERP y la gestión del cambio
+            que hace que todo lo demás funcione.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#contacto" class="btn btn-primary">Invítame a tu evento</a>
+            <a href="blog/index.html" class="btn btn-ghost">Leer el blog</a>
+          </div>
         </div>
+        <figure class="hero-photo reveal">
+          <!-- Cuando esté la foto: <img src="assets/solenny.jpg" alt="Solenny Peralta López"> -->
+          <div class="photo-placeholder" role="img" aria-label="Solenny Peralta López">
+            <span class="monogram">SP</span>
+            <span class="monogram-sub">psolenny.me</span>
+          </div>
+        </figure>
       </div>
       <div class="hero-stats container reveal" role="list" aria-label="Logros destacados">
         <div class="stat" role="listitem">
           <span class="stat-number">250+</span>
-          <span class="stat-label">usuarios adoptaron el nuevo ERP Odoo que lideré</span>
+          <span class="stat-label">usuarios adoptaron el ERP cuya implementación lideré</span>
         </div>
         <div class="stat" role="listitem">
           <span class="stat-number">50+</span>
           <span class="stat-label">capacitaciones lideradas en un solo año</span>
         </div>
         <div class="stat" role="listitem">
-          <span class="stat-number">3</span>
-          <span class="stat-label">líneas de negocio migradas en simultáneo</span>
+          <span class="stat-number">5</span>
+          <span class="stat-label">países donde he compartido charlas y paneles</span>
         </div>
       </div>
     </section>
@@ -85,26 +104,57 @@
           <p>
             Entiendo las reglas de negocio, los procesos y los números — y también los sistemas,
             los datos y los equipos técnicos. Por eso puedo <strong>traducir objetivos de negocio en
-            implementaciones que funcionan</strong>: evaluando procesos, gestionando riesgos, capacitando
-            equipos y liderando la gestión del cambio para que la adopción sí ocurra. Así lideré el
-            <strong>proyecto Orión</strong> y la implementación de un ERP para más de 250 usuarios
-            con 3 líneas de negocio en simultáneo.
+            implementaciones que la gente realmente adopta</strong>: evaluando procesos, gestionando
+            riesgos, capacitando equipos y liderando la gestión del cambio.
           </p>
           <p>
-            Soy Scrum Master certificada, con formación en ingeniería en sistemas y más de 5 años
-            gestionando proyectos de innovación tecnológica. Y fuera de la oficina, co-organizo
-            <a href="#comunidad">PythonSDQ</a>, la comunidad de Python de Santo Domingo.
+            Soy Scrum Master certificada, ingeniera en sistemas y gerente de proyectos de innovación
+            con más de 5 años de experiencia. Comparto lo que aprendo en
+            <a href="#charlas">charlas y comunidades</a> — actualmente co-organizo
+            PythonSDQ, la comunidad de Python de Santo Domingo.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- ============ EXPERIENCIA ============ -->
-    <section class="section section-alt" id="experiencia">
+    <!-- ============ CASOS ============ -->
+    <section class="section section-alt" id="casos">
       <div class="container">
         <div class="section-heading">
-          <p class="kicker section-kicker">02 — Experiencia</p>
-          <h2>Trayectoria en Cecomsa</h2>
+          <p class="kicker section-kicker">02 — Casos</p>
+          <h2>Resultados, no promesas</h2>
+        </div>
+        <div class="cases-grid">
+          <article class="case-card reveal">
+            <p class="kicker">Implementación ERP</p>
+            <h3>3 líneas de negocio, 250+ usuarios, un solo go-live</h3>
+            <p>
+              Lideré la migración de una empresa completa a un nuevo ERP (Odoo): de la evaluación
+              de reglas de negocio y procesos hasta el arranque en producción, con la adopción
+              de los usuarios como prioridad número uno.
+            </p>
+            <span class="badge-soon">Caso completo — próximamente</span>
+          </article>
+          <article class="case-card reveal">
+            <p class="kicker">Gestión del cambio</p>
+            <h3>Proyecto Orión: el cambio como proyecto, no como anexo</h3>
+            <p>
+              Diseñé y lideré una iniciativa de gestión del cambio paralela a la implementación
+              tecnológica: trabajo líder por líder y más de 50 capacitaciones en un año para
+              que la transformación ocurriera de verdad.
+            </p>
+            <span class="badge-soon">Caso completo — próximamente</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAYECTORIA ============ -->
+    <section class="section" id="trayectoria">
+      <div class="container">
+        <div class="section-heading">
+          <p class="kicker section-kicker">03 — Trayectoria</p>
+          <h2>Crecer liderando la transformación</h2>
         </div>
         <ol class="timeline">
           <li class="timeline-item reveal">
@@ -114,8 +164,9 @@
             <div class="timeline-content">
               <h3>Gerente de Proyectos de Innovación y Servicios TI</h3>
               <p>
-                Dirección de proyectos de innovación de la empresa: planificación y ejecución,
-                gestión de equipos, recursos y stakeholders, y cumplimiento normativo.
+                Dirijo el portafolio de proyectos de innovación de una empresa de tecnología:
+                planificación y ejecución, gestión de equipos, recursos y stakeholders,
+                y cumplimiento normativo.
               </p>
             </div>
           </li>
@@ -161,10 +212,10 @@
     </section>
 
     <!-- ============ HABILIDADES ============ -->
-    <section class="section" id="habilidades">
+    <section class="section section-alt" id="habilidades">
       <div class="container">
         <div class="section-heading">
-          <p class="kicker section-kicker">03 — Habilidades</p>
+          <p class="kicker section-kicker">04 — Habilidades</p>
           <h2>Herramientas y métodos</h2>
         </div>
         <div class="skills-grid">
@@ -207,25 +258,47 @@
       </div>
     </section>
 
-    <!-- ============ COMUNIDAD ============ -->
-    <section class="section section-alt" id="comunidad">
+    <!-- ============ CHARLAS Y COMUNIDAD ============ -->
+    <section class="section" id="charlas">
       <div class="container section-grid">
         <div class="section-heading">
-          <p class="kicker section-kicker">04 — Comunidad</p>
+          <p class="kicker section-kicker">05 — Charlas y comunidad</p>
           <h2>Compartir también es liderar</h2>
         </div>
         <div class="section-body">
-          <ul class="community-list">
+          <p>
+            He compartido charlas y paneles con comunidades tech de cinco países,
+            hablando de tecnología, comunidad y carrera.
+          </p>
+          <ul class="talks-list">
+            <li class="reveal">
+              <span class="talk-event">Python Colombia</span>
+              <span class="talk-type">Panel sobre IA</span>
+            </li>
+            <li class="reveal">
+              <span class="talk-event">PyDay Chile</span>
+              <span class="talk-type">Charla</span>
+            </li>
+            <li class="reveal">
+              <span class="talk-event">Python Panamá</span>
+              <span class="talk-type">Charla</span>
+            </li>
+            <li class="reveal">
+              <span class="talk-event">GitHub</span>
+              <span class="talk-type">Charla</span>
+            </li>
+            <li class="reveal">
+              <span class="talk-event">Software Gurú</span>
+              <span class="talk-type">Charla</span>
+            </li>
+          </ul>
+          <ul class="community-list" style="margin-top: 3rem;">
             <li class="reveal">
               <h3>PythonSDQ — Co-organizadora<span class="badge-activa">Activa</span></h3>
               <p>
                 Co-organizo la comunidad de Python de Santo Domingo: meetups, charlas técnicas
                 y espacios para que la comunidad tech dominicana crezca y se conecte.
               </p>
-            </li>
-            <li class="reveal">
-              <h3>Charlista internacional</h3>
-              <p>Charlas en GitHub, Software Gurú, PyDay Chile y Python Panamá; panelista sobre IA en Python Colombia.</p>
             </li>
             <li class="reveal">
               <h3>PyLadies SDQ &amp; Google DevFest</h3>
@@ -237,17 +310,41 @@
     </section>
 
     <!-- ============ CONTACTO ============ -->
-    <section class="section contact" id="contacto">
+    <section class="section section-alt contact" id="contacto">
       <div class="container">
-        <p class="kicker">05 — Contacto</p>
-        <h2 class="contact-title">¿Trabajamos juntos?</h2>
+        <p class="kicker">06 — Contacto</p>
+        <h2 class="contact-title">¿Conversamos?</h2>
         <p class="contact-sub">
-          Si buscas a alguien que lidere tu próximo proyecto de tecnología o quieres invitarme
-          a un evento de comunidad, escríbeme.
+          Tres formas de trabajar conmigo — elige la tuya y escríbeme.
         </p>
-        <a href="mailto:psolenny@gmail.com" class="btn btn-primary btn-lg">psolenny@gmail.com</a>
+        <div class="offer-grid">
+          <article class="offer reveal">
+            <h3>Charlas y eventos</h3>
+            <p>
+              Invítame a tu conferencia, meetup o empresa para hablar de transformación digital,
+              gestión de proyectos y adopción tecnológica.
+            </p>
+            <a href="mailto:psolenny@gmail.com?subject=Invitaci%C3%B3n%20a%20charla">Proponer una charla →</a>
+          </article>
+          <article class="offer reveal">
+            <h3>Mentoría y consultoría</h3>
+            <p>
+              Acompaño a profesionales y equipos en gestión de proyectos, implementaciones
+              de ERP y gestión del cambio.
+            </p>
+            <a href="mailto:psolenny@gmail.com?subject=Mentor%C3%ADa%20o%20consultor%C3%ADa">Agendar conversación →</a>
+          </article>
+          <article class="offer reveal">
+            <h3>Colaboraciones</h3>
+            <p>
+              Proyectos, contenido, podcasts u oportunidades donde una traductora entre
+              negocio y tecnología pueda aportar.
+            </p>
+            <a href="mailto:psolenny@gmail.com?subject=Colaboraci%C3%B3n">Proponer colaboración →</a>
+          </article>
+        </div>
         <div class="contact-links">
-          <a href="https://www.linkedin.com/in/solennyperalta" rel="noopener" target="_blank">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/psolenny/" rel="noopener" target="_blank">LinkedIn</a>
           <span aria-hidden="true">·</span>
           <a href="https://github.com/Peraltasolenny" rel="noopener" target="_blank">GitHub</a>
         </div>
